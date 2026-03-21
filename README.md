@@ -1,2 +1,3 @@
-# flex-travel-planner-yp6k
-Automated issue comment bot repository
+# Flex Travel Planner Yp6K
+
+Automated issue comment bot repository.
